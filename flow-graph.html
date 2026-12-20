@@ -154,17 +154,31 @@ body{font-family:var(--font-song);}
 /* 配合外层 index.html 的半透明卡片，让背景图透出来；
    单独打开本文件时（无 .embedded）保持原有白底 */
 body.embedded{background:transparent!important;}
-body.embedded .mapbox{background:rgba(255,255,255,.04)!important;}
-body.embedded .panel{background:rgba(255,255,255,.20)!important;}
-body.embedded .card{background:rgba(255,255,255,.30)!important;}
+body.embedded .mapbox{background:transparent!important;}
+body.embedded .panel{
+  background:radial-gradient(120% 100% at 50% 45%,
+    rgba(251,250,246,.20) 0%,
+    rgba(251,250,246,.14) 55%,
+    rgba(251,250,246,.05) 100%)!important;
+}
+body.embedded .card{
+  background:radial-gradient(130% 110% at 50% 45%,
+    rgba(251,250,246,.18) 0%,
+    rgba(251,250,246,.11) 58%,
+    rgba(251,250,246,.03) 100%)!important;
+  border-color:rgba(26,26,26,.07)!important;
+  box-shadow:none!important;
+}
 /* 内嵌时隐藏自带侧栏标题（外层已有「第三章 互利共护 / 8 让守护者有回报」） */
 body.embedded .panel .chip,
 body.embedded .panel h2,
 body.embedded .panel .sub{display:none!important;}
-/* SVG 节点圆点：白底调淡，避免在透出的背景上出现刺眼白块 */
-body.embedded .pnode circle.dot{fill:rgba(255,255,255,.55)!important;}
+/* SVG 节点圆圈：进一步调淡，让背景图从圆圈内透出，同时数字仍可读 */
+body.embedded .pnode circle.dot{fill:rgba(251,250,246,.30)!important;}
+body.embedded .deal circle.dn{fill:rgba(234,246,240,.45)!important;}
+body.embedded .centerNode circle:nth-child(2){fill:rgba(251,250,246,.28)!important;}
 body.embedded .dline{stroke-opacity:.85!important;}
-body.embedded .tip{background:rgba(255,255,255,.96)!important;}
+body.embedded .tip{background:rgba(251,250,246,.92)!important;}
 </style>
 </head>
 <body data-page-node-id="99jT58gFtHbrwn53AMZREB">

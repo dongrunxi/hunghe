@@ -371,10 +371,12 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 /* s5 的资金流向图是白底 SVG 卡片：保持不透明，避免背景透进图表干扰文字 */
 /* s5 资金流向图：卡片半透明 + 内层 flow-graph 透明底，背景图可透出 */
 #s5 .frame{
-  background:rgba(255,255,255,.16)!important;
-  border-color:rgba(26,26,26,.10)!important;
-  box-shadow:0 4px 16px rgba(43,43,38,.05)!important;
+  background:transparent!important;
+  border-color:rgba(26,26,26,.08)!important;
+  box-shadow:none!important;
 }
+/* 关键：iframe 元素本身默认带 #fff 白底，会挡住 s5 背景图，必须透明 */
+#s5 .frame iframe{background:transparent!important;}
 /* s6 九省地图：保持不透明白底（地图本身信息量大，白底更清晰） */
 #s6 .frame{background:#fff!important;}
 
