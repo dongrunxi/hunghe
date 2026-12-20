@@ -145,56 +145,7 @@ p.body .g,p.body .y{color:var(--ink);font-family:var(--font-hei);}
   position:fixed; top:0; left:0; right:0; height:3px; z-index:99; background:transparent;
 }
 .topbar i{display:block; height:100%; width:0; background:var(--gold);}
-/* ===== 编辑模式 ===== */
-#editbar{
-  position:fixed; right:10px; bottom:12px; z-index:999;
-  display:flex; flex-direction:column; gap:8px; align-items:flex-end;
-}
-/* 浏览态：只露出一个小圆钮，鼠标移上去才展开，避免遮挡正文 */
-#editbar .btn-edit{
-  width:38px;height:38px;padding:0;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
-  font-size:16px;opacity:.42;transition:opacity .2s,transform .2s;
-  background:var(--card);
-}
-#editbar:hover .btn-edit{opacity:1;}
-body.editing #editbar .btn-edit{
-  width:auto;height:auto;padding:9px 14px;border-radius:20px;
-  font-size:12.5px;opacity:1;
-}
-/* 编辑模式：按钮组常驻且完整 */
-body.editing #editbar{gap:8px;}
-#editbar button{
-  font-family:var(--font-hei); font-size:12.5px; font-weight:400; cursor:pointer;
-  padding:9px 14px; border-radius:20px; border:1px solid var(--line);
-  background:var(--card); color:var(--ink); box-shadow:0 4px 14px rgba(43,43,38,.14);
-}
-#editbar button:hover{border-color:var(--gold); color:var(--gold);}
-#editbar button.primary{background:var(--gold); border-color:var(--gold); color:#fff;}
-#editbar button.primary:hover{background:#a3761f; color:#fff;}
-body.editing [contenteditable="true"]{
-  outline:1px dashed rgba(185,138,43,.55); outline-offset:3px;
-  background:rgba(227,184,92,.10); border-radius:3px; cursor:text;
-}
-body.editing [contenteditable="true"]:focus{
-  outline:2px solid var(--gold); background:rgba(227,184,92,.18);
-}
-#edittip{
-  position:fixed; left:50%; top:10px; transform:translateX(-50%); z-index:999;
-  background:var(--ink); color:#fff; font-size:12px; font-weight:400;
-  padding:8px 14px; border-radius:16px; display:none; white-space:nowrap;
-}
-body.editing #edittip{display:block;}
-#delblock{
-  position:fixed; z-index:1000; display:none;
-  /* 仅编辑模式下可用 */
-  font-family:var(--font-hei); font-size:11.5px; font-weight:400; cursor:pointer;
-  padding:6px 10px; border-radius:14px; border:1px solid #C0483B;
-  background:#fff; color:#1A1A1A; box-shadow:0 3px 10px rgba(43,43,38,.16);
-  white-space:nowrap;
-}
-#delblock:hover{background:#C0483B; color:#fff;}
-body.editing #delblock.on{display:block;}
+
 </style>
 <style id="__dm_no_drag_style__">* { -webkit-user-drag: none !important; }</style><style id="__dm_bindable_badge_style__">[data-sp-bindable="database"]{outline:1px dashed #0088ff;outline-offset:2px;border-radius:4px;}[data-sp-bindable="database"] *{pointer-events:none !important;transition:none !important;animation:none !important;}[data-sp-bindable="database"]{transition:none !important;animation:none !important;}
 /* ===== 数据来源：分行结构化，不挤成一行 ===== */
@@ -233,19 +184,8 @@ body.editing #delblock.on{display:block;}
   display:inline-block;margin-right:6px;padding:1px 6px;border-radius:4px;
   background:rgba(185,138,43,.14);color:var(--ink);font-size:10px;letter-spacing:.08em;
 }
-/* 非编辑模式：隐藏编辑提示条与删除按钮，避免遮挡正文 */
-#edittip{display:none!important;}
-body:not(.editing) #delblock{display:none!important;}
 
-/* 编辑钮：浏览态只显示 ✎ 图标，进入编辑后显示完整文字 */
-#editbar .btn-edit .bt{display:none;}
-body.editing #editbar .btn-edit .bt{display:inline;}
-#editbar .btn-edit .bi{font-size:16px;line-height:1;}
-body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
-/* 浏览态隐藏编辑提示条 */
-#edittip{display:none!important;}
 
-/* 编辑器：还原时一并清掉 localStorage 缓存（脚本内已处理） */
 
 /* ===== 十年之变 · 两屏背景图 =====
    s3  水土保持率：黄土高原梯田绿岸
@@ -492,7 +432,7 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 <!-- ============ 第3屏 水质之变 ============ -->
 <section id="s3d" data-page-node-id="oLAKQ6UqOnebKg0dQyZT1I">
   <div class="eyebrow" data-page-node-id="s0knnbTc6xfgsFD4HC9PvA">第二章 十年之变</div>
-  <h2 data-page-node-id="KmETB4caMK49tUtBq2jZzd">水质：四年，从落后 3 个点到反超 1.8 个点</h2>
+  <h2 data-page-node-id="KmETB4caMK49tUtBq2jZzd"><span class="num" data-page-node-id="E0yqcXkgXZGXEu5bmH">7</span>水质：四年，从落后 3 个点到反超 1.8 个点</h2>
   <p class="body" data-page-node-id="BEEZQpMGoejPBEpukzLBLy">2021 年，黄河流域 Ⅰ—Ⅲ 类水质断面占 <span class="y" data-page-node-id="E5LSEZUWlmDItYW3wAHde9">81.9%</span>，比全国地表水平均水平（84.9%）低 3.0 个百分点。</p>
   <p class="body" data-page-node-id="J1TdmstNAFU8xVs8AQyrkh">2025 年升至 <span class="g" data-page-node-id="4q1Gt96D9VtoeP1qWXQP5K">93.2%</span>，高于全国（91.4%）<strong data-page-node-id="fWmxKh59KK6rASF8r1nBOF">1.8 个百分点</strong>——较 2021 年落后 3.0 个点，四年完成反超，流域水质整体评定为「优」。</p>
   <p class="body" data-page-node-id="2EsEVabq7Yf71ChHEqWAAl">四年提高 <strong data-page-node-id="TsIfHUdyvXaPgBlbu7Amal">11.3 个百分点</strong>，同期全国提高 6.5 个百分点，改善速度约为全国的 1.7 倍。</p>
@@ -678,197 +618,9 @@ if('IntersectionObserver' in window){
 setTimeout(drawWater, 6000);
 </script>
 
-<!-- ============ 文案编辑模式（导出时会自动剔除） ============ -->
-<div id="edittip" data-page-node-id="JBMuLYHK1HbuZu6z4QfnLU">编辑模式：点文字直接改 · 点块右侧「删除本块」可整段删掉 · 改完点「导出 HTML」保存</div>
-<div id="editbar" data-page-node-id="Etu2s4v83Gwk5TEg0Uywq0">
-  <button id="btnEdit" class="primary btn-edit" title="编辑文案" data-page-node-id="LjxcVOY8N0quaQ6la3e8Wk"><span class="bi">✎</span><span class="bt">编辑文案</span></button>
-  <button id="btnExport" hidden="" data-page-node-id="foP4IZvQ43YxGMzhzoqoXS">⭳ 导出 HTML</button>
-  <button id="btnReset" hidden="" data-page-node-id="ulfSAHeleEFt3S5S7y68Dn">↺ 还原原文</button>
-</div>
 
-<script id="editscript">
-(function(){
-  var SEL = 'h1,.kicker,.sub,.lede,.eyebrow,h2,p.body,.src,.hint,.srcbox,.endsign b,.endsign p,.stat b,.stat span';
-  var KEY = 'hh_copy_edits_v2';   /* 版本号：DOM 结构变更时递增，旧缓存自动作废 */
-  var btnEdit = document.getElementById('btnEdit');
-  var btnExport = document.getElementById('btnExport');
-  var btnReset = document.getElementById('btnReset');
-  var editing = false;
 
-  function blocks(){ return Array.prototype.slice.call(document.querySelectorAll(SEL)); }
 
-  /* 把已保存的修改回填到页面 */
-  function load(){
-    var raw;
-    try { raw = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch(e){ raw = null; }
-    if(!raw) return;
-    var els = blocks();
-    var keys = Object.keys(raw);
-    /* 校验：元素数量不一致说明页面结构已变，旧缓存会错位，直接丢弃 */
-    if(keys.length !== els.length){
-      try { localStorage.removeItem(KEY); } catch(e){}
-      return;
-    }
-    keys.forEach(function(i){
-      if(els[i]) els[i].innerHTML = raw[i];
-    });
-  }
-  function save(){
-    var data = {}, els = blocks();
-    els.forEach(function(el, i){ data[i] = el.innerHTML; });
-    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch(e){}
-  }
-
-  function setEditing(on){
-    editing = on;
-    blocks().forEach(function(el){
-      if(on){ el.setAttribute('contenteditable','true'); }
-      else { el.removeAttribute('contenteditable'); }
-    });
-    document.body.classList.toggle('editing', on);
-    btnEdit.textContent = on ? '✓ 完成编辑' : '✎ 编辑文案';
-    btnEdit.classList.toggle('primary', !on);
-    btnExport.hidden = !on;
-    btnReset.hidden = !on;
-    if(on) save();
-    else if(typeof hideDel === 'function') hideDel();
-  }
-
-  btnEdit.addEventListener('click', function(){
-    setEditing(!editing);
-    if(!editing) window.scrollTo({top: window.scrollY, behavior: 'instant'});
-  });
-
-  document.addEventListener('input', function(e){
-    if(editing && e.target.closest('[contenteditable="true"]')) save();
-  });
-
-  /* ===== 删除「整个文字块」（元素本身，不只是里面的字） ===== */
-  var delBtn = document.createElement('button');
-  delBtn.id = 'delblock';
-  delBtn.type = 'button';
-  delBtn.textContent = '✕ 删除本块';
-  delBtn.title = '把这个文字块整段删掉（含空行）';
-  document.body.appendChild(delBtn);
-  var activeEl = null;
-
-  function hideDel(){ delBtn.classList.remove('on'); }
-
-  function positionDel(el){
-    var r = el.getBoundingClientRect();
-    if(r.bottom < 0 || r.top > innerHeight){ hideDel(); return; }
-    delBtn.classList.add('on');
-    var top = Math.max(8, r.top - 12);
-    var left = Math.min(r.right + 6, innerWidth - 92);
-    if(left < 4) left = 4;
-    delBtn.style.top = top + 'px';
-    delBtn.style.left = left + 'px';
-  }
-
-  function removeBlock(el){
-    if(!el || !el.parentNode) return;
-    var prev = el.previousElementSibling;
-    el.parentNode.removeChild(el);
-    activeEl = null;
-    hideDel();
-    save();
-    if(prev){
-      var t = prev.closest('[contenteditable="true"]');
-      if(t) focusEnd(t);
-    }
-  }
-
-  function focusEnd(el){
-    try{
-      el.focus();
-      var range = document.createRange();
-      range.selectNodeContents(el);
-      range.collapse(false);
-      var sel = window.getSelection();
-      sel.removeAllRanges(); sel.addRange(range);
-      activeEl = el; positionDel(el);
-    }catch(e){}
-  }
-
-  document.addEventListener('focusin', function(e){
-    if(!editing) return;
-    var el = e.target.closest ? e.target.closest('[contenteditable="true"]') : null;
-    if(!el){ hideDel(); return; }
-    activeEl = el;
-    positionDel(el);
-  });
-
-  document.addEventListener('focusout', function(e){
-    var el = e.target.closest ? e.target.closest('[contenteditable="true"]') : null;
-    if(el) setTimeout(function(){ if(document.activeElement !== delBtn) hideDel(); }, 120);
-  });
-
-  delBtn.addEventListener('mousedown', function(e){ e.preventDefault(); });
-  delBtn.addEventListener('click', function(){ removeBlock(activeEl); });
-
-  /* 空块里再按一次退格/删除键 → 整块删掉，光标回到上一段末尾 */
-  document.addEventListener('keydown', function(e){
-    if(!editing) return;
-    var el = document.activeElement;
-    if(!el || !el.getAttribute || el.getAttribute('contenteditable') !== 'true') return;
-    if(e.key !== 'Backspace' && e.key !== 'Delete') return;
-    if(el.textContent.replace(/\s|\u00a0/g,'') === ''){
-      e.preventDefault();
-      removeBlock(el);
-    }
-  });
-
-  addEventListener('scroll', function(){ if(editing && activeEl && delBtn.classList.contains('on')) positionDel(activeEl); }, {passive:true});
-  addEventListener('resize', function(){ if(editing && activeEl && delBtn.classList.contains('on')) positionDel(activeEl); });
-
-  btnReset.addEventListener('click', function(){
-    if(!confirm('清除你做的全部文案修改，恢复最初版本？')) return;
-    try { localStorage.removeItem(KEY); } catch(e){}
-    location.reload();
-  });
-
-  /* 导出：克隆文档 → 去掉编辑痕迹、工具条与编辑脚本 → 下载 index.html */
-  function buildExportHTML(){
-    var clone = document.documentElement.cloneNode(true);
-    clone.querySelectorAll('[contenteditable]').forEach(function(el){ el.removeAttribute('contenteditable'); });
-    var tb = clone.querySelector('#editbar'); if(tb) tb.parentNode.removeChild(tb);
-    var tip = clone.querySelector('#edittip'); if(tip) tip.parentNode.removeChild(tip);
-    var es = clone.querySelector('#editscript'); if(es) es.parentNode.removeChild(es);
-    var db = clone.querySelector('#delblock'); if(db) db.parentNode.removeChild(db);
-    /* 清掉被清空的文字块，避免导出后留下空行 */
-    clone.querySelectorAll('p.body,.src,.hint,.sub,.lede,.eyebrow,.stat span,.stat b,.endsign p').forEach(function(el){
-      if(!el.textContent.replace(/\s|\u00a0/g,'')) el.parentNode.removeChild(el);
-    });
-    /* 数字卡的数值和说明都被清空时，整张卡一起删 */
-    clone.querySelectorAll('.stat').forEach(function(card){
-      if(!card.textContent.replace(/\s|\u00a0/g,'')) card.parentNode.removeChild(card);
-    });
-    var body = clone.querySelector('body');
-    if(body) body.classList.remove('editing');
-    return '<!DOCTYPE html>\n' + clone.outerHTML;
-  }
-  window.__buildExport = buildExportHTML;
-
-  btnExport.addEventListener('click', function(){
-    var html = buildExportHTML();
-    var blob = new Blob([html], {type:'text/html;charset=utf-8'});
-    var a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
-    a.download = 'index.html';
-    document.body.appendChild(a); a.click(); document.body.removeChild(a);
-    setTimeout(function(){ URL.revokeObjectURL(a.href); }, 3000);
-    alert('已导出新的 index.html。\n把它覆盖到 D:\\work\\黄河H5成品\\ 里同名文件即可生效（建议先把旧文件改名留底）。');
-  });
-
-  load();
-})();
-window.addEventListener('message', function(e){
-  if(e.data && e.data.type === 'hhcard'){
-    var f = document.querySelector('iframe[src*="6-H5"]');
-    if(f) f.style.height = e.data.open ? '1200px' : '950px';
-  }
-});
-</script><button id="delblock" type="button" title="把这个文字块整段删掉（含空行）">✕ 删除本块</button><button id="delblock" type="button" title="把这个文字块整段删掉（含空行）" data-page-node-id="iIsB0L9a9KPlg1oEXAPEEn">✕ 删除本块</button>
 
 
 
