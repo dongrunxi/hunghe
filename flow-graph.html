@@ -157,15 +157,15 @@ body.embedded{background:transparent!important;}
 body.embedded .mapbox{background:transparent!important;}
 body.embedded .panel{
   background:radial-gradient(120% 100% at 50% 45%,
-    rgba(251,250,246,.20) 0%,
-    rgba(251,250,246,.14) 55%,
-    rgba(251,250,246,.05) 100%)!important;
+    rgba(251,250,246,.72) 0%,
+    rgba(251,250,246,.64) 55%,
+    rgba(251,250,246,.5) 100%)!important;
 }
 body.embedded .card{
   background:radial-gradient(130% 110% at 50% 45%,
-    rgba(251,250,246,.18) 0%,
-    rgba(251,250,246,.11) 58%,
-    rgba(251,250,246,.03) 100%)!important;
+    rgba(251,250,246,.78) 0%,
+    rgba(251,250,246,.68) 58%,
+    rgba(251,250,246,.54) 100%)!important;
   border-color:rgba(26,26,26,.07)!important;
   box-shadow:none!important;
 }
@@ -173,15 +173,21 @@ body.embedded .card{
 body.embedded .panel .chip,
 body.embedded .panel h2,
 body.embedded .panel .sub{display:none!important;}
-/* 内嵌时背景图透出，说明文字加深到近黑并加白色描边，保证在浅色实景上清晰可读 */
+/* 内嵌时背景图变淡成底纹，说明文字用纯黑压在浅底上，保证清晰（不加白色描边，避免发虚发灰） */
 body.embedded .numrow .d,
 body.embedded .legend,
+body.embedded .legend .lg,
 body.embedded .tip .tv,
 body.embedded .card p,
 body.embedded .card li,
-body.embedded .card td{
+body.embedded .card td,
+body.embedded .src,
+body.embedded .qblk .qs,
+body.embedded .card .kv .k,
+body.embedded .card .kv .v,
+body.embedded .card b{
   color:#1A1A1A!important;
-  text-shadow:0 1px 2px rgba(251,250,246,.9),0 0 3px rgba(251,250,246,.7)!important;
+  text-shadow:none!important;
 }
 /* SVG 节点圆圈：进一步调淡，让背景图从圆圈内透出，同时数字仍可读 */
 body.embedded .pnode circle.dot{fill:rgba(251,250,246,.30)!important;}

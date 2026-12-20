@@ -103,13 +103,13 @@ p.body .g,p.body .y{color:var(--ink);font-family:var(--font-hei);}
 .cover::before{
   content:""; position:absolute; inset:0; pointer-events:none;
   background:linear-gradient(180deg,
-    rgba(251,250,246,.92) 0%,
-    rgba(251,250,246,.82) 20%,
-    rgba(251,250,246,.70) 38%,
-    rgba(251,250,246,.58) 52%,
-    rgba(251,250,246,.44) 66%,
-    rgba(251,250,246,.52) 84%,
-    rgba(251,250,246,.80) 100%);
+    rgba(251,250,246,.94) 0%,
+    rgba(251,250,246,.88) 20%,
+    rgba(251,250,246,.82) 38%,
+    rgba(251,250,246,.74) 52%,
+    rgba(251,250,246,.66) 66%,
+    rgba(251,250,246,.70) 84%,
+    rgba(251,250,246,.86) 100%);
 }
 /* 封面内容层置于图片之上 */
 .cover > *{position:relative; z-index:1;}
@@ -260,12 +260,12 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
   background-image:url("bg-wetland.jpg");
   background-position:center 46%;
 }
-/* 实景背景清晰可见：提亮去饱和 + 淡米白薄纱，文字直接压在图上 */
+/* 背景作浅淡底纹：米白纱幕加浓，背景隐约可见，黑字更突出 */
 #s3::before,#s3d::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:rgba(251,250,246,.30);
-  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
-  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  background:rgba(251,250,246,.70);
+  backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
+  -webkit-backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
 }
 /* ===== s3b 水土流失面积（漏斗图）：黄河源头扎陵湖 =====
    与 s3 同一章、同一视觉语言：去卡片、图表直接浮在背景图上 */
@@ -277,9 +277,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s3b::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:rgba(251,250,246,.30);
-  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
-  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  background:rgba(251,250,246,.70);
+  backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
+  -webkit-backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
 }
 #s3b > *{position:relative; z-index:1;}
 /* 漏斗图：去卡片，图表区改羽化纱幕 */
@@ -298,9 +298,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 /* s3d 正文更长更密（5 段 + 5 个水球），薄纱略浓，保证长段落可读 */
 #s3d::before{
-  background:rgba(251,250,246,.44);
-  backdrop-filter:brightness(1.12) saturate(.52) contrast(.95);
-  -webkit-backdrop-filter:brightness(1.12) saturate(.52) contrast(.95);
+  background:rgba(251,250,246,.74);
+  backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
+  -webkit-backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
 }
 /* s5 互利共护：湿地绿洲 + 鸟群 + 远山
    正文仅 4 段（密度低于 s3d），背景可透出稍多；
@@ -313,9 +313,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s5::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:rgba(251,250,246,.28);
-  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
-  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  background:rgba(251,250,246,.72);
+  backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
+  -webkit-backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
 }
 /* 内容层置于图片之上（position 必须非 static，否则 z-index 不生效） */
 #s5 > *{position:relative; z-index:1;}
@@ -329,9 +329,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s6::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:rgba(251,250,246,.30);
-  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
-  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  background:rgba(251,250,246,.70);
+  backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
+  -webkit-backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
 }
 #s6 > *{position:relative; z-index:1;}
 
@@ -345,9 +345,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s7::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:rgba(251,250,246,.26);
-  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
-  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  background:rgba(251,250,246,.68);
+  backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
+  -webkit-backdrop-filter:brightness(1.06) saturate(.4) contrast(.98);
 }
 #s7 > *{position:relative; z-index:1;}
 #s3 > *,#s3d > *{position:relative; z-index:1;}
