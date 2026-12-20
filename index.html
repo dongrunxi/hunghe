@@ -260,15 +260,12 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
   background-image:url("bg-wetland.jpg");
   background-position:center 46%;
 }
-/* 米白纱幕：上浓下淡，文字区几乎纯纸色，下方露出图像 */
+/* 实景背景清晰可见：提亮去饱和 + 淡米白薄纱，文字直接压在图上 */
 #s3::before,#s3d::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,
-    rgba(251,250,246,.96) 0%,
-    rgba(251,250,246,.93) 30%,
-    rgba(251,250,246,.88) 55%,
-    rgba(251,250,246,.80) 78%,
-    rgba(251,250,246,.74) 100%);
+  background:rgba(251,250,246,.30);
+  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
 }
 /* ===== s3b 水土流失面积（漏斗图）：黄河源头扎陵湖 =====
    与 s3 同一章、同一视觉语言：去卡片、图表直接浮在背景图上 */
@@ -280,13 +277,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s3b::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,
-    rgba(251,250,246,.95) 0%,
-    rgba(251,250,246,.92) 26%,
-    rgba(251,250,246,.86) 42%,
-    rgba(251,250,246,.78) 58%,
-    rgba(251,250,246,.68) 80%,
-    rgba(251,250,246,.70) 100%);
+  background:rgba(251,250,246,.30);
+  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
 }
 #s3b > *{position:relative; z-index:1;}
 /* 漏斗图：去卡片，图表区改羽化纱幕 */
@@ -303,24 +296,11 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
       rgba(251,250,246,.28) 100%)!important;
   border-radius:14px;
 }
-/* s3 底部与下一屏（米白底）之间做融白过渡，避免背景图被生硬截断 */
-#s3::after{
-  content:""; position:absolute; left:0; right:0; bottom:0; height:22%;
-  pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,
-    rgba(251,250,246,0) 0%,
-    rgba(251,250,246,.55) 55%,
-    rgba(251,250,246,.92) 88%,
-    rgba(251,250,246,1) 100%);
-}
-/* s3d 正文更长更密（5 段 + 5 个水球），罩子单独加浓，保证长段落可读 */
+/* s3d 正文更长更密（5 段 + 5 个水球），薄纱略浓，保证长段落可读 */
 #s3d::before{
-  background:linear-gradient(180deg,
-    rgba(251,250,246,.97) 0%,
-    rgba(251,250,246,.95) 40%,
-    rgba(251,250,246,.92) 62%,
-    rgba(251,250,246,.86) 82%,
-    rgba(251,250,246,.80) 100%);
+  background:rgba(251,250,246,.44);
+  backdrop-filter:brightness(1.12) saturate(.52) contrast(.95);
+  -webkit-backdrop-filter:brightness(1.12) saturate(.52) contrast(.95);
 }
 /* s5 互利共护：湿地绿洲 + 鸟群 + 远山
    正文仅 4 段（密度低于 s3d），背景可透出稍多；
@@ -333,14 +313,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s5::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,
-    rgba(251,250,246,.93) 0%,
-    rgba(251,250,246,.88) 24%,
-    rgba(251,250,246,.80) 38%,
-    rgba(251,250,246,.70) 46%,
-    rgba(251,250,246,.52) 56%,
-    rgba(251,250,246,.44) 72%,
-    rgba(251,250,246,.54) 100%);
+  background:rgba(251,250,246,.28);
+  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
 }
 /* 内容层置于图片之上（position 必须非 static，否则 z-index 不生效） */
 #s5 > *{position:relative; z-index:1;}
@@ -354,14 +329,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s6::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,
-    rgba(251,250,246,.96) 0%,
-    rgba(251,250,246,.93) 22%,
-    rgba(251,250,246,.88) 34%,
-    rgba(251,250,246,.80) 44%,
-    rgba(251,250,246,.70) 56%,
-    rgba(251,250,246,.62) 78%,
-    rgba(251,250,246,.70) 100%);
+  background:rgba(251,250,246,.30);
+  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
 }
 #s6 > *{position:relative; z-index:1;}
 
@@ -375,13 +345,9 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 }
 #s7::before{
   content:""; position:absolute; inset:0; pointer-events:none; z-index:0;
-  background:linear-gradient(180deg,
-    rgba(251,250,246,.95) 0%,
-    rgba(251,250,246,.92) 26%,
-    rgba(251,250,246,.87) 44%,
-    rgba(251,250,246,.80) 60%,
-    rgba(251,250,246,.72) 78%,
-    rgba(251,250,246,.66) 100%);
+  background:rgba(251,250,246,.26);
+  backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
+  -webkit-backdrop-filter:brightness(1.10) saturate(.55) contrast(.96);
 }
 #s7 > *{position:relative; z-index:1;}
 #s3 > *,#s3d > *{position:relative; z-index:1;}
@@ -412,13 +378,6 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
 /* s6 九省地图：保持不透明白底（地图本身信息量大，白底更清晰） */
 #s6 .frame{background:#fff!important;}
 
-/* ===== s4 制度聚力：去掉 iframe 卡片框，让 timeline 的背景图铺满全宽 ===== */
-#s4 .frame{
-  border:0!important;border-radius:0!important;box-shadow:none!important;
-  background:transparent!important;overflow:visible!important;
-  margin-top:2px!important;
-}
-#s4 .frame iframe{background:transparent!important;}
 </style></head>
 <body data-page-node-id="QCfhzu8wDDFq8nu9pdusHp" style="position: relative;">
 <div class="topbar" data-page-node-id="czwlbWXZGJiMW5giNHjQGo"><i id="bar" data-page-node-id="va3YIaBKEvQ89JYJGma2pm" style="width: 100.006%;"></i></div>
@@ -457,7 +416,7 @@ body.editing #editbar .btn-edit .bi{font-size:12.5px;margin-right:4px;}
   <p class="body" data-page-node-id="admDB9Si63aUzBrC2ElAyc">1987 年「八七」分水方案让沿黄各省首次有了明确用水份额；1999 年起实施全流域水量统一调度，属全国首次。</p>
   <p class="body" data-page-node-id="CmoFFVyOOf3XPlXRE5fW65">2018 年底九省区全面建立河长制，联防联控机制覆盖全流域。</p>
   <p class="body" data-page-node-id="VmK3ZsqF9wAdg8oRchhfyW">以下各章的数据，都可以放回这条时间线上读：制度先行，数据是它的验收结果。</p>
-  <div class="frame" data-page-node-id="UvuPEbOUP5z69aIsAGHOV4"><iframe src="timeline.html?embed=1" loading="lazy" title="黄河流域生态治理制度里程碑" style="height:82vh;" data-page-node-id="2rJDPtCIWHHd36YjwawEzE"></iframe></div>
+  <div class="frame" data-page-node-id="UvuPEbOUP5z69aIsAGHOV4"><iframe src="timeline.html" loading="lazy" title="黄河流域生态治理制度里程碑" data-page-node-id="2rJDPtCIWHHd36YjwawEzE"></iframe></div>
   <div class="hint" data-page-node-id="yGGG2NbbpirAvC6KZqtDiU">可交互 · 点击节点查看详情 ｜ 画面下方继续滑动</div>
   <div class="src" data-page-node-id="43D9NdP1ndmUzioB4cMLSG">来源：中共中央、国务院《黄河流域生态保护和高质量发展规划纲要》、《中华人民共和国黄河保护法》</div>
 </section>
