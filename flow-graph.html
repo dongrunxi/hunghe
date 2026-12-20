@@ -173,6 +173,16 @@ body.embedded .card{
 body.embedded .panel .chip,
 body.embedded .panel h2,
 body.embedded .panel .sub{display:none!important;}
+/* 内嵌时背景图透出，说明文字加深到近黑并加白色描边，保证在浅色实景上清晰可读 */
+body.embedded .numrow .d,
+body.embedded .legend,
+body.embedded .tip .tv,
+body.embedded .card p,
+body.embedded .card li,
+body.embedded .card td{
+  color:#1A1A1A!important;
+  text-shadow:0 1px 2px rgba(251,250,246,.9),0 0 3px rgba(251,250,246,.7)!important;
+}
 /* SVG 节点圆圈：进一步调淡，让背景图从圆圈内透出，同时数字仍可读 */
 body.embedded .pnode circle.dot{fill:rgba(251,250,246,.30)!important;}
 body.embedded .deal circle.dn{fill:rgba(234,246,240,.45)!important;}
